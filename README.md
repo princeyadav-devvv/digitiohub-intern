@@ -11,4 +11,5 @@ during my Full Stack Engineer internship.
 - Git and GitHub
 
 ## Purpose
-To practice coding and complete weekly assignments.
+To practice coding and complete weekly assignments
+my internship practice repo
